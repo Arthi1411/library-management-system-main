@@ -1,0 +1,9 @@
+com\library\model\Book.class
+com\library\model\Transaction.class
+com\library\Main.class
+com\library\TestConnection.class
+com\library\model\Member.class
+com\library\util\HibernateUtil.class
+com\library\util\LibraryLogger.class
+com\library\service\DatabaseService.class
+com\library\service\TransactionFactory.class
